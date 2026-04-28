@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Collection Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Marvel_Logo.svg" 
+             alt="Logo Marvel" class="logo-header">
+        <div class="overlay">
+            <h1>Marvel Collection Store</h1>
+            <p>Os melhores itens colecionáveis para verdadeiros fãs do universo Marvel</p>
+        </div>
+    </header>
+
+    
+    <section class="produtos">
+        <h2>Produtos em Destaque</h2>
+        <div class="grid-produtos">
+            
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/81CnvOG8+YL._AC_SX679_.jpg" alt="Funko Pop Homem de Ferro">
+                <h3>Funko Pop - Homem de Ferro</h3>
+                <p>Figura colecionável detalhada do Homem de Ferro, edição limitada dos Vingadores.</p>
+                <span class="preco">R$ 149,90</span>
+            </div>
+            
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/71LX6Qik4vL._SY466_.jpg" alt="Quadrinho Guerra Civil">
+                <h3>Quadrinho - Guerra Civil</h3>
+                <p>Edição de luxo do clássico confronto entre Capitão América e Homem de Ferro.</p>
+                <span class="preco">R$ 89,90</span>
+            </div>
+
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/71Wwc55Sy5L._AC_SX679_.jpg" alt="Funko Pop Homem-Aranha">
+                <h3>Funko Pop - Homem-Aranha</h3>
+                <p>Versão inspirada no traje do Homem-Aranha do filme “No Way Home”.</p>
+                <span class="preco">R$ 139,90</span>
+            </div>
+
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/61v2hczgmGL._AC_SX679_.jpg" alt="Funko Pop Capitão América">
+                <h3>Funko Pop - Capitão América</h3>
+                <p>Edição especial com o escudo original e base personalizada do herói.</p>
+                <span class="preco">R$ 159,90</span>
+            </div>
+
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/717uqJggWUL._AC_SY879_.jpg" alt="Boneco Thanos">
+                <h3>Boneco - Thanos</h3>
+                <p>Miniatura do poderoso vilão com a Manopla do Infinito detalhada.</p>
+                <span class="preco">R$ 189,90</span>
+            </div>
+
+            <div class="produto">
+                <img src="https://m.media-amazon.com/images/I/61BO8zerJIL._AC_SX679_.jpg" alt="Funko Pop Viúva Negra">
+                <h3>Funko Pop - Viúva Negra</h3>
+                <p>Figura inspirada na personagem do filme “Black Widow”. Edição de colecionador.</p>
+                <span class="preco">R$ 129,90</span>
+            </div>
+        </div>
+    </section>
+
+    
+    <section>
+        <h2>COLEÇÕES EXCLUSIVAS? VOCÊ ENCONTRA AQUI!</h2>
+        <p>
+            Na <strong>Marvel Collection Store</strong>, você encontra action figures, quadrinhos raros, bonecos colecionáveis e itens exclusivos
+            dos maiores heróis da Marvel. Cada peça é pensada para fãs que valorizam qualidade e autenticidade.
+        </p>
+
+        <div class="cta">
+            <p><strong>Cadastre-se na nossa lista de espera e seja o primeiro a saber sobre novos lançamentos!</strong></p>
+        </div>
+
+        <form id="formCadastro">
+            <input type="text" id="nome" placeholder="Ex: Milene Vieira" required>
+            <input type="email" id="email" placeholder="Ex: milene@gmail.com" required>
+            <button type="submit">ENTRAR NA LISTA</button>
+        </form>
+
+        <div id="lista">
+            <h3>Lista de interessados:</h3>
+            <ul id="resultados"></ul>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
